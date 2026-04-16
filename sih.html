@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishi Rental App - Modern Farming Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sih.css">
+</head>
+<body class="text-gray-800">
+
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2">
+                <svg class="w-8 h-8 text-green-600" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="35" cy="65" r="20" stroke="currentColor" stroke-width="8"/>
+                    <circle cx="80" cy="75" r="10" stroke="currentColor" stroke-width="8"/>
+                    <path d="M70 75 L55 65 L55 45 L25 45 L25 30 L45 30 L55 45 M55 45 L85 45 L85 60 Z" stroke="currentColor" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+                </svg>
+                <span class="text-2xl font-bold">Krishi Rental</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-gray-600 hover:text-green-600 transition-colors">Home</a>
+                <a href="#services" class="text-gray-600 hover:text-green-600 transition-colors">Services</a>
+                <a href="#features" class="text-gray-600 hover:text-green-600 transition-colors">Features</a>
+                <a href="login.html" class="text-gray-600 hover:text-green-600 transition-colors">Account</a>
+                <a href="#contact" class="text-gray-600 hover:text-green-600 transition-colors">Contact</a>
+                <a href="#download" class="bg-green-600 text-white px-5 py-2 rounded-full hover:bg-green-700 transition-shadow shadow-md hover:shadow-lg">Download</a>
+            </div>
+            <div class="md:hidden">
+                 <button class="text-gray-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                 </button>
+            </div>
+        </nav>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="#home" class="block text-gray-600 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="#services" class="block text-gray-600 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="#features" class="block text-gray-600 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Features</a>
+                <a href="login.html" class="block text-gray-600 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Account</a>
+                <a href="#contact" class="block text-gray-600 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Contact</a>
+                <a href="#download" class="block bg-green-600 text-white px-5 py-2 rounded-full hover:bg-green-700 mx-4 my-2">Download</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="relative pt-32 pb-16 md:pt-48 md:pb-24 overflow-hidden bg-green-50">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+                        Modern Farming, <span class="text-green-600">On Demand.</span>
+                    </h1>
+                    <p class="mt-4 text-lg text-gray-600 max-w-lg mx-auto md:mx-0">
+                        Rent the right agricultural equipment, right when you need it. Browse, book, and boost your productivity with the Krishi Rental App.
+                    </p>
+                    <div class="mt-8 flex justify-center md:justify-start space-x-4">
+                        <a href="#download" class="bg-green-600 text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-green-700 transition-transform hover:scale-105 shadow-lg">Download App</a>
+                        <a href="#features" class="bg-white text-gray-800 px-8 py-3 rounded-full text-lg font-semibold hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">Learn More</a>
+                    </div>
+                </div>
+                <div id="image-slider" class="relative w-full max-w-xl mx-auto rounded-lg overflow-hidden shadow-2xl h-56 md:h-80">
+                    <div class="slider-inner flex h-full transition-transform duration-500 ease-in-out">
+                        <div class="slide w-full flex-shrink-0">
+                            <img src="4535c5ff52f6d2437297c19157f44f04.jpg" alt="Tractor for rent" class="w-full h-full object-cover">
+                        </div>
+                        <div class="slide w-full flex-shrink-0">
+                            <img src="AgricultureHarvesting-DeClarkFarms_F_20181030_0068_web_hero.jpg" alt="Harvester for rent" class="w-full h-full object-cover">
+                        </div>
+                        <div class="slide w-full flex-shrink-0">
+                            <img src="National_Agro_Happy_Seeder.jpg" alt="Plough for rent" class="w-full h-full object-cover">
+                        </div>
+                         <div class="slide w-full flex-shrink-0">
+                            <img src="001_241_IMG_01-roe405430_11-scaled.jpg" alt="Seeder for rent" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <button id="prev-btn" class="slider-btn absolute top-1/2 left-3 transform -translate-y-1/2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+                    </button>
+                    <button id="next-btn" class="slider-btn absolute top-1/2 right-3 transform -translate-y-1/2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+                    </button>
+                    <div id="slider-dots" class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+                        </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="services" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold">Our Core Services</h2>
+                    <p class="mt-3 text-lg text-gray-500 max-w-2xl mx-auto">Providing the tools and support for modern agriculture.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="fade-in bg-gray-50 p-8 rounded-xl shadow-lg border border-gray-100">
+                        <div class="bg-green-100 text-green-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
+                           <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a3.002 3.002 0 013.39-2.142 3.002 3.002 0 013.39 2.142m0 0A3 3 0 0017 13V6a3 3 0 00-3-3V3m-4 0v3m0 0a3 3 0 00-3 3v4a3 3 0 003 3m0-9h.01"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mt-6">Equipment Rental</h3>
+                        <p class="mt-2 text-gray-500">Access a vast library of farming equipment from verified owners near you.</p>
+                    </div>
+                    <div class="fade-in delay-1 bg-gray-50 p-8 rounded-xl shadow-lg border border-gray-100">
+                        <div class="bg-green-100 text-green-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mt-6">Skilled Operators</h3>
+                        <p class="mt-2 text-gray-500">Optionally hire certified and experienced operators along with your equipment.</p>
+                    </div>
+                    <div class="fade-in delay-2 bg-gray-50 p-8 rounded-xl shadow-lg border border-gray-100">
+                        <div class="bg-green-100 text-green-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
+                           <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mt-6">24/7 Support</h3>
+                        <p class="mt-2 text-gray-500">Get round-the-clock assistance for any booking or operational queries.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="py-20 md:py-28 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold">Explore Our Equipment</h2>
+                    <p class="mt-3 text-lg text-gray-500 max-w-2xl mx-auto">Find the perfect tool for your needs, from tilling to harvesting.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="fade-in bg-white p-6 rounded-xl shadow-lg border border-gray-100 text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="4535c5ff52f6d2437297c19157f44f04.jpg" alt="Tractor" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800">Tractor</h3>
+                        <p class="text-gray-500 mt-2">For ploughing, tilling, and planting.</p>
+                        <p class="text-green-600 font-bold mt-2">Starts at ₹1200/day</p>
+                        <a href="#" class="mt-4 inline-block bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition-shadow shadow-md">View Details</a>
+                    </div>
+                    <div class="fade-in delay-1 bg-white p-6 rounded-xl shadow-lg border border-gray-100 text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="AgricultureHarvesting-DeClarkFarms_F_20181030_0068_web_hero.jpg" alt="Combine Harvester" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800">Combine Harvester</h3>
+                        <p class="text-gray-500 mt-2">Efficiently harvest a variety of crops.</p>
+                        <p class="text-green-600 font-bold mt-2">Starts at ₹2500/day</p>
+                        <a href="#" class="mt-4 inline-block bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition-shadow shadow-md">View Details</a>
+                    </div>
+                    <div class="fade-in delay-2 bg-white p-6 rounded-xl shadow-lg border border-gray-100 text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="National_Agro_Happy_Seeder.jpg" alt="Happy Seeder" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800">Happy Seeder</h3>
+                        <p class="text-gray-500 mt-2">Sow wheat without burning residue.</p>
+                         <p class="text-green-600 font-bold mt-2">Starts at ₹800/day</p>
+                        <a href="#" class="mt-4 inline-block bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition-shadow shadow-md">View Details</a>
+                    </div>
+                    <div class="fade-in delay-3 bg-white p-6 rounded-xl shadow-lg border border-gray-100 text-center transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="001_241_IMG_01-roe405430_11-scaled.jpg" alt="Field Sprayer" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800">Field Sprayer</h3>
+                        <p class="text-gray-500 mt-2">For precise pesticide application.</p>
+                        <p class="text-green-600 font-bold mt-2">Starts at ₹750/day</p>
+                        <a href="#" class="mt-4 inline-block bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition-shadow shadow-md">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="labour" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="fade-in">
+                        <img src="1500x900_342715-baldev-singh1440.jpg" alt="Farmers working in a field" class="rounded-xl shadow-lg w-full">
+                    </div>
+                    <div class="fade-in delay-1 text-center md:text-left">
+                        <h2 class="text-3xl md:text-4xl font-bold">Hire Skilled Farm Labour</h2>
+                        <p class="mt-4 text-lg text-gray-600">
+                            Need an extra hand? Easily find and hire reliable agricultural workers for seasonal tasks like planting, weeding, and harvesting.
+                        </p>
+                        <ul class="mt-6 space-y-3 text-gray-600 text-left inline-block">
+                            <li class="flex items-center">
+                                <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Planting & Sowing</span>
+                            </li>
+                             <li class="flex items-center">
+                                <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Weeding & Crop Maintenance</span>
+                            </li>
+                             <li class="flex items-center">
+                                <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Harvesting & Collection</span>
+                            </li>
+                        </ul>
+                         <div class="mt-8">
+                            <a href="#" class="bg-green-600 text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-green-700 transition-transform hover:scale-105 shadow-lg">Find Labour Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="features" class="py-20 md:py-28">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold">Why Choose Krishi Rental?</h2>
+                    <p class="mt-3 text-lg text-gray-500 max-w-2xl mx-auto">Everything you need for efficient farming, right at your fingertips.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="fade-in bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                        <div class="bg-green-100 text-green-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mt-6">Easy Booking</h3>
+                        <p class="mt-2 text-gray-500">Find and rent equipment in just a few taps. Simple, fast, and convenient.</p>
+                    </div>
+                    <div class="fade-in delay-1 bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                        <div class="bg-green-100 text-green-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mt-6">Wide Equipment Range</h3>
+                        <p class="mt-2 text-gray-500">From tractors to harvesters, access a huge inventory from trusted local owners.</p>
+                    </div>
+                    <div class="fade-in delay-2 bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                        <div class="bg-green-100 text-green-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
+                           <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mt-6">Verified Owners</h3>
+                        <p class="mt-2 text-gray-500">Rent with confidence. All equipment owners are verified for quality and reliability.</p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold">Get Started in 3 Easy Steps</h2>
+                    <p class="mt-3 text-lg text-gray-500 max-w-2xl mx-auto">Farming just got a whole lot simpler.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-12 text-center relative">
+                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 -mt-8">
+                         <svg class="w-full" height="4" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 2 H 1000" stroke="#cbd5e1" stroke-width="4" stroke-dasharray="10 10"/>
+                        </svg>
+                    </div>
+
+                    <div class="fade-in z-10">
+                        <div class="relative bg-white">
+                            <div class="bg-green-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto text-2xl font-bold">1</div>
+                            <h3 class="text-2xl font-semibold mt-6">Search & Select</h3>
+                            <p class="mt-2 text-gray-500">Use your location to find nearby equipment. Filter by type and availability.</p>
+                        </div>
+                    </div>
+                    <div class="fade-in delay-1 z-10">
+                         <div class="relative bg-white">
+                            <div class="bg-green-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto text-2xl font-bold">2</div>
+                            <h3 class="text-2xl font-semibold mt-6">Book & Confirm</h3>
+                            <p class="mt-2 text-gray-500">Choose your dates and book instantly. Get confirmation from the owner.</p>
+                        </div>
+                    </div>
+                    <div class="fade-in delay-2 z-10">
+                         <div class="relative bg-white">
+                            <div class="bg-green-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto text-2xl font-bold">3</div>
+                            <h3 class="text-2xl font-semibold mt-6">Work & Pay</h3>
+                            <p class="mt-2 text-gray-500">Get your work done and pay securely through the app. It's that easy!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="account" class="py-20 md:py-28 bg-green-50">
+             <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold">Account & Verification</h2>
+                    <p class="mt-3 text-lg text-gray-500 max-w-2xl mx-auto">Join our community and verify your identity for a trusted experience.</p>
+                </div>
+                <div class="fade-in grid md:grid-cols-2 gap-12 items-center">
+                    <div class="text-center md:text-left">
+                        <h3 class="text-2xl font-bold">Create Your Free Account</h3>
+                        <p class="mt-4 text-gray-600">Manage your bookings, save favorite equipment, and get exclusive offers by joining our platform.</p>
+                        <div class="mt-6">
+                            <a href="#" class="inline-block bg-green-600 text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-green-700 transition-transform hover:scale-105 shadow-lg">Sign Up Now</a>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <img src="Blog_Paytm_How-To-Get-Duplicate-Aadhar-Card-800x500.jpg" alt="Aadhaar Card Illustration" class="mx-auto rounded-lg mb-6 max-w-xs">
+                        <h3 class="text-2xl font-bold text-center">Verify with Aadhaar</h3>
+                        <p class="mt-2 text-gray-500 text-center text-sm">For added security and trust, please verify your account with your Aadhaar number.</p>
+                        <div class="mt-4">
+                            <label for="aadhaar" class="block text-sm font-medium text-gray-700">Aadhaar Number</label>
+                            <input type="text" id="aadhaar" name="aadhaar" placeholder="xxxx-xxxx-xxxx" class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div class="mt-4 text-center">
+                             <button type="submit" class="w-full bg-gray-700 text-white px-6 py-2 rounded-full font-semibold hover:bg-gray-800 transition-shadow shadow-lg">Verify Aadhaar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 md:py-28">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold">Get In Touch</h2>
+                    <p class="mt-3 text-lg text-gray-500 max-w-2xl mx-auto">Have questions? We'd love to hear from you.</p>
+                </div>
+                <div class="fade-in max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-lg">
+                    <form action="#" method="POST">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="name" name="name" class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500">
+                            </div>
+                             <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="email" name="email" class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="Phone No" class="block text-sm font-medium text-gray-700">Phone No</label>
+                            <input type="number" id="number" name="number" class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500">
+                        </div
+                        class="mt-6">
+
+                             <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                             <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500"></textarea>
+                        </div>
+                        
+                        <div class="mt-6 text-center">
+                            <button type="submit" class="bg-green-600 text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-green-700 transition-shadow shadow-lg">Send Message</button>
+                        </div>
+                        
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="download" class="py-20 md:py-28 bg-green-600 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <div class="fade-in">
+                    <h2 class="text-3xl md:text-4xl font-bold">Ready to Revolutionize Your Farm?</h2>
+                    <p class="mt-4 text-lg text-green-100 max-w-2xl mx-auto">Download the Krishi Rental App today and join a community of smart farmers across India.</p>
+                    <div class="mt-8 flex justify-center space-x-4">
+                        <a href="#" class="bg-white text-green-600 px-6 py-3 rounded-lg flex items-center space-x-3 hover:bg-gray-100 transition-shadow shadow-lg">
+                           <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.55 12.5C17.55 11.63 17.77 10.78 18.21 10.03H14.1V14.13H17.7C17.62 14.59 17.55 15.06 17.55 15.54C17.55 18.23 19.58 20.4 22.23 20.4C22.5 20.4 22.77 20.37 23 20.32V20.4C23 21.78 21.93 22.91 20.57 23C19.23 23.09 18 22.18 17.2 21.1C16.4 22.18 15.23 23.09 13.88 23C12.52 22.91 11.45 21.78 11.45 20.4V20.32C11.68 20.37 11.95 20.4 12.22 20.4C14.87 20.4 16.9 18.23 16.9 15.54C16.9 15.06 16.83 14.59 16.75 14.13H12.65V10.03H16.12C15.68 9.28 15.45 8.43 15.45 7.56C15.45 4.87 13.42 2.7 10.77 2.7C8.12 2.7 6.1 4.87 6.1 7.56C6.1 8.43 6.32 9.28 6.76 10.03H1V14.13H5.1C5.18 14.59 5.25 15.06 5.25 15.54C5.25 18.23 3.22 20.4 0.57 20.4C0.3 20.4 0.02 20.37 0 20.32V20.4C0 21.78 1.07 22.91 2.43 23C3.77 23.09 5 22.18 5.8 21.1C6.6 22.18 7.77 23.09 9.12 23C10.48 22.91 11.55 21.78 11.55 20.4V20.32C11.27 20.37 11 20.4 10.72 20.4C8.07 20.4 6.05 18.23 6.05 15.54C6.05 15.06 6.12 14.59 6.2 14.13H10.3V10.03H6.83C7.27 9.28 7.5 8.43 7.5 7.56C7.5 5.56 9.04 4.02 10.77 4.02C12.5 4.02 14.05 5.56 14.05 7.56C14.05 8.43 13.82 9.28 13.38 10.03H23V1H17.55V12.5Z"></path></svg>
+                            <div>
+                                <span class="block text-xs">Download on the</span>
+                                <span class="block text-lg font-semibold">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bg-white text-green-600 px-6 py-3 rounded-lg flex items-center space-x-3 hover:bg-gray-100 transition-shadow shadow-lg">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M21.5,12.2C21.5,12.2,21.5,12.2,21.5,12.2l-3.3-3.2v6.4L21.5,12.2z M17.2,4.2L5.4,1.8C4.9,1.7,4.4,2.1,4.3,2.6L1.8,14.4c-0.1,0.5,0.3,1,0.8,1.1 l2.8,0.6L17.2,4.2z M2.6,16.5l2.8,0.6l2.9,6.2c0.2,0.4,0.7,0.6,1.1,0.4l3.1-1.5l-3.6-3.8L2.6,16.5z M18.2,15.8l-4.3,2.1 c-0.4,0.2-0.9,0-1.1-0.4l-2.9-6.2l12-2.8C22.4,8.3,22.4,14.7,18.2,15.8z"></path></svg>
+                            <div>
+                                <span class="block text-xs">GET IT ON</span>
+                                <span class="block text-lg font-semibold">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Krishi Rental App. All Rights Reserved.</p>
+            <p class="mt-2 text-sm text-gray-400">Made with ❤️ for the Indian Farmer.</p>
+            <p class="mt-2 text-sm text-gray-400">phone number-8000210234</p>
+        </div>
+    </footer>
+
+    <script src="sih.js" defer></script>
+
+</body>
+</html>
